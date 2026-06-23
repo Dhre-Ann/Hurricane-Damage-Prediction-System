@@ -25,4 +25,6 @@ Worldometers - GPD data for Caribbean Islands.
 
 Research Paper - A review of loss and damage in the Caribbean (1994 to 2024)
 * Source: https://ca1-clm.edcdn.com/publications/Review-of-loss-and-damage-in-the-Caribbean-1994-2024.pdf?v=1717576292
-* Imported into damages.csv
+* Imported into damages.
+
+## Phase 1: 
