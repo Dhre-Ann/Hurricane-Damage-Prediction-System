@@ -27,4 +27,6 @@ Research Paper - A review of loss and damage in the Caribbean (1994 to 2024)
 * Source: https://ca1-clm.edcdn.com/publications/Review-of-loss-and-damage-in-the-Caribbean-1994-2024.pdf?v=1717576292
 * Imported into damages.
 
-## Phase 1: 
+## Phase 1: Data Inspection
+
+In this phase, I've gone through my hurricanes.csv file, to inspect the data and get familiar with it before writing a script to clean it
