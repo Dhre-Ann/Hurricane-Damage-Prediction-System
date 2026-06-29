@@ -23,4 +23,5 @@ hurricane_data = hurricane_data.query("Storm_Names != '---'")
 hurricane_data = hurricane_data.drop(columns="#")
 
 # saving the cleaned data
-hurricane_data.to_csv("./data/cleaned/hurricanes.csv", index=False) # index=False to avoid saving the index column
+# index=False to avoid saving the index column
+hurricane_data.to_csv("./data/cleaned/hurricanes.csv", index=False)
