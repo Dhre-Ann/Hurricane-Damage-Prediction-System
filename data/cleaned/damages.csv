@@ -1,0 +1,69 @@
+Country,Total value of economic loss and damage reported ,Report,Year,Storm Name,Amount,Amount Low,Amount High,Currency,Amount Type
+Antigua and Barbuda,"$1,501,546,110 XCD 
+($556,128,189 USD)","NDC, NatCom",1995,Hurricane Luis,"346,550,000","346,550,000","346,550,000",XCD,exact
+Antigua and Barbuda,"$1,501,546,110 XCD 
+($556,128,189 USD)","NDC, NatCom",1998,Hurricane Georges,"200,000,000","200,000,000","200,000,000",XCD,exact
+Antigua and Barbuda,"$1,501,546,110 XCD 
+($556,128,189 USD)","NDC, NatCom",1999,Hurricane Jose and Lenny,"247,430,000","247,430,000","247,430,000",XCD,exact
+Antigua and Barbuda,"$1,501,546,110 XCD 
+($556,128,189 USD)","NDC, NatCom",2008,Hurricane Omar,"48,600,000","48,600,000","48,600,000",XCD,exact
+Antigua and Barbuda,"$1,501,546,110 XCD 
+($556,128,189 USD)","NDC, NatCom",2010,Hurricane Earl,"52,000,000","52,000,000","52,000,000",XCD,exact
+Antigua and Barbuda,"$1,501,546,110 XCD 
+($556,128,189 USD)","NDC, NatCom",2017,Hurricane Irma,"599,966,110","599,966,110","599,966,110",XCD,exact
+Antigua and Barbuda,"$1,501,546,110 XCD 
+($556,128,189 USD)","NDC, NatCom",2013,Tornado,"7,000,000","7,000,000","7,000,000",XCD,exact
+The Bahamas,"$36,070,000,000 USD","NDC, BUR",2015,Joaquin,"120,000,000","120,000,000","120,000,000",USD,exact
+The Bahamas,"$36,070,000,000 USD","NDC, BUR",2016,Hurricane Matthew,"600,000,000","600,000,000","600,000,000",USD,exact
+The Bahamas,"$36,070,000,000 USD","NDC, BUR",2017,Hurricane Irma,"1,350,000,000","1,350,000,000","1,350,000,000",USD,exact
+The Bahamas,"$36,070,000,000 USD","NDC, BUR",2019,Hurricane Dorian,"34,000,000,000","34,000,000,000","34,000,000,000",USD,exact
+Barbados,"$13,500,000 USD",NatCom,2004,Hurricane Ivan,"5,000,000","5,000,000","5,000,000",USD,exact
+Barbados,"$13,500,000 USD",NatCom,2010,Hurricane Tomas,"8,500,000","8,500,000","8,500,000",USD,exact
+Dominica,">$3,286,000,000 USD",NatCom,2011,Heavy rain,"100,000,000","100,000,000",,USD,minimum
+Dominica,">$3,286,000,000 USD",NatCom,2013,December heavy rains,"20,000,000","20,000,000","20,000,000",USD,exact
+Dominica,">$3,286,000,000 USD",NatCom,2015,Tropical Storm Erika,"483,000,000","483,000,000","483,000,000",USD,exact
+Dominica,">$3,286,000,000 USD",NatCom,2017,Hurricane Maria,"2,683,000,000","2,683,000,000","2,683,000,000",USD,exact
+Grenada,"$994,300,000 USD",NatCom,1999,Hurricane Lenny,"94,300,000","94,300,000","94,300,000",USD,exact
+Grenada,"$994,300,000 USD",NatCom,2004,Hurricane Ivan,"900,000,000","900,000,000","900,000,000",USD,exact
+Guyana,"$67,465,000 USD","BUR, NatCom",2005,Flooding,"52,600,000","52,600,000","52,600,000",USD,exact
+Guyana,"$67,465,000 USD","BUR, NatCom",2007,Heavy Rainfall,"150,000","150,000","150,000",USD,exact
+Guyana,"$67,465,000 USD","BUR, NatCom",2011,Heavy Rainfall,"15,000","15,000","15,000",USD,exact
+Guyana,"$67,465,000 USD","BUR, NatCom",2010,Drought,"14,700,000","14,700,000","14,700,000",USD,exact
+Haiti,"$1,906,369,027 USD",NDC,2004,Hurricane Jeanne,"6,369,027","6,369,027","6,369,027",USD,exact
+Haiti,"$1,906,369,027 USD",NDC,2016,Hurricane Matthew,"1,900,000,000","1,900,000,000","1,900,000,000",USD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,1999,Rainfall,"123,100,000","123,100,000","123,100,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2002,Heavy Rains,"201,149,197","201,149,197","201,149,197",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2002,Flood Rains,"2,200,300,000","2,200,300,000","2,200,300,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2004,Hurricane Ivan,"34,079,000,000","34,079,000,000","34,079,000,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2005,Hurricane Dennis And Emily,"5,951,300,000","5,951,300,000","5,951,300,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2005,Hurricane Wilma,"3,636,100,000","3,636,100,000","3,636,100,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2007,Hurricane Dean,"23,800,000,000","23,800,000,000","23,800,000,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2008,Tropical Storm Gustav,"15,500,000,000","15,500,000,000","15,500,000,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2010,Tropical Storm Nicole,"20,600,000,000","20,600,000,000","20,600,000,000",JMD,exact
+Jamaica,"$107,543,000,000 JMD 
+($6,882,748,750 USD)",NatCom,2012,Hurricane Sandy,"1,452,000,000","1,452,000,000","1,452,000,000",JMD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",1995,Hurricane Luis,"197,000,000","197,000,000","197,000,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",1998,Hurricane Georges,"445,000,000","445,000,000","445,000,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",1999,Hurricane Jose,"3,800,000","3,800,000","3,800,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",1999,Hurricane Lenny,"41,900,000","41,900,000","41,900,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",2008,Hurricane Omar,"11,000,000","11,000,000","11,000,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",2010,Hurricane Earl,"3,000,000","3,000,000","3,000,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",2010,Subtropical Storm Otto,"20,100,000","20,100,000","20,100,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",2017,Hurricane Irma,"19,700,000","19,700,000","19,700,000",USD,exact
+Saint Kitts and Nevis,"$749,400,000 USD","NDC, NatCom",2017,Hurricane Maria,"7,900,000","7,900,000","7,900,000",USD,exact
+Saint Lucia,"$439,200,000 USD",NAP,2010,Hurricane Tomas,"350,000,000","350,000,000",,USD,minimum
+Saint Lucia,"$439,200,000 USD",NAP,2013,Heavy rainfall,89200000,89200000,89200000,USD,exact
+Saint Vincent and the Grenadines,"$108,400,00 to $122,200,00 USD",NAP,2013,Heavy rain and flooding,,"108,400,000","122,200,000",USD,range
+Suriname,"$1,312,869 SRD",NatCom,2015,Sibibusi Event,"900,260","900,260","900,260",SRD,exact
+Suriname,"$1,312,869 SRD",NatCom,2016,Sibibusi Event,"900,260","900,260","900,260",SRD,exact
+Suriname,"$1,312,869 SRD",NatCom,2019,Sibibusi Event,"191,155","191,155","191,155",SRD,exact
+Trinidad and Tobago,"$1,100,000,000 USD",NatCom,2012,Flooding and storms,"1,100,000,000","1,100,000,000","1,100,000,000",USD,exact
