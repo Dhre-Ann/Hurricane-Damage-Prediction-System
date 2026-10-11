@@ -29,4 +29,29 @@ Research Paper - A review of loss and damage in the Caribbean (1994 to 2024)
 
 ## Phase 1: Data Inspection
 
-In this phase, I've gone through my hurricanes.csv file, to inspect the data and get familiar with it before writing a script to clean it
+In this phase, I've gone through my hurricanes.csv file, to inspect the data and get familiar with it before writing a script to clean it.
+
+### Done:
+
+- [x] Inspect hurricanes in `notebooks/01_data_inspection.ipynb`
+- [x] Clean hurricanes in `src/clean_hurricanes.py` and save `data/cleaned/hurricanes.csv`
+- [x] Clean population in `src/clean_population.py` and save `data/cleaned/population.csv`
+- [x] Clean damages in `src/clean_damages.py` and save `data/cleaned/damages.csv`
+- [x] Inspect and clean GDP in `notebooks/02_data_cleaning.ipynb` and `src/clean_gdp.py`, saved to `data/cleaned/gdp_data.csv`
+
+## Phase 2: Data Cleaning & Preparation
+
+The four source files are cleaned. This phase ends when those files are one master dataset.
+
+### To Do:
+
+- [ ] Write down what is still missing or messy in each cleaned file (pressure stored as `---`, mixed damage currencies, range and minimum reports, GDP rows outside the Caribbean)
+- [ ] Make country names match across `hurricanes.csv`, `damages.csv`, `population.csv`, and `gdp_data.csv`
+- [ ] Convert population values to numbers
+- [ ] Convert every damage amount to USD
+- [ ] Adjust those USD amounts for inflation to one common year
+- [ ] Pick one damage figure when a report is a range or a minimum, and record the rule used
+- [ ] Merge hurricane landfalls with damage, population, and GDP
+- [ ] Save the master dataset and note any rows that could not be matched
+
+Deliverable: master dataset ready for analysis.

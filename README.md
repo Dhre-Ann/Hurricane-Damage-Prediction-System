@@ -16,6 +16,7 @@ This project serves as a practical application of:
 * Data Engineering
 * Monte Carlo Simulation
 * MATLAB (maybe)
+* LLM integration (explaining model results, not replacing them)
 
 ---
 
@@ -78,6 +79,7 @@ The project will be considered successful if it can:
 * Improve prediction performance over simple category-based estimates.
 * Demonstrate measurable error metrics (MAE, RMSE, R²).
 * Successfully generate predictions for active storms during hurricane season.
+* Explain a prediction in plain language without changing the model's numbers.
 
 ---
 
@@ -239,9 +241,86 @@ Deliverable:
 
 ---
 
+The phases above produce the numbers. The next phases add an assistant on top of that engine. The assistant explains a result, compares scenarios, and may only report a damage figure that Python already calculated.
+
+## Phase 9: Plain-Language Briefings
+
+Package one model result and send it to the GPT API:
+
+* Storm characteristics used in the prediction
+* Estimated damage
+* Uncertainty range, once Phase 7 exists
+* Country context (population, GDP) and the data sources behind them
+
+The reply is a short briefing a non-specialist can read. Every figure in that briefing is copied from the model output.
+
+Deliverable:
+
+* A function that turns one prediction into a written briefing.
+
+---
+
+## Phase 10: Questions and Scenario Comparisons
+
+Let a user ask follow-up questions about a briefing that was already generated.
+
+Support a small set of comparisons, such as:
+
+* The same island at two storm categories
+* The same storm affecting two countries
+* A historical storm versus the model's estimate for that storm
+
+Answers stay tied to results the model has already produced. If a comparison has not been run, the assistant says so.
+
+Deliverable:
+
+* A question-and-answer loop over saved predictions.
+
+---
+
+## Phase 11: Approved Calculations
+
+Give the assistant a short list of Python functions it is allowed to call, for example:
+
+* Predict damage for one storm and country
+* Compare two scenarios
+* Summarize a Monte Carlo distribution
+
+The assistant requests the calculation. The application runs it and returns the numbers. Every loss figure in the reply comes from that function call.
+
+A small FastAPI app, or a local script with the same function list, is enough for this phase.
+
+Deliverable:
+
+* An assistant that calls the prediction engine for every number it reports.
+
+---
+
+## Phase 12: Assistant Checks
+
+Test the numerical model and the assistant separately.
+
+Check that the assistant:
+
+* Refuses to guess when the model has no output
+* Does not add causes, dollar amounts, or country facts that were not provided
+* Survives a failed or slow API call without presenting a made-up estimate
+
+Record, for each test call:
+
+* API cost
+* Response time
+* Whether the call failed
+
+Deliverable:
+
+* A checklist and a log showing what the assistant got right, what it refused, and what it cost.
+
+---
+
 # Stretch Goals
 
-* Interactive dashboard
+* Interactive dashboard (charts, scenarios, and the Phase 9–12 assistant in one place)
 * Caribbean Vulnerability Index
 * Hurricane risk heat maps
 * Climate trend analysis
@@ -278,6 +357,11 @@ Deliverable:
 * NumPy
 * MATLAB
 
+### Assistant
+
+* OpenAI API
+* FastAPI (or a small local Python backend with the same function list)
+
 ---
 
 # Final Deliverable
@@ -288,4 +372,5 @@ A hurricane damage prediction platform capable of:
 2. Predicting economic losses from future storms.
 3. Simulating hurricane scenarios.
 4. Providing real-time predictions during hurricane season.
-5. Demonstrating strong Python, statistics, and data science skills.
+5. Explaining those predictions in plain language, using an assistant that calls the model for every number.
+6. Demonstrating strong Python, statistics, and data science skills.
